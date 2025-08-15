@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopEase</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">ShopEase</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#cart">Cart 🛒 <span id="cart-count">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section with scrolling background images -->
+  <section id="home" class="home-section">
+    <div class="scrolling-background">
+      <div class="image-strip">
+
+        <img src="image5.png" alt="Image 1" />
+        <img src="image6.png" alt="Image 2" />
+        <img src="image4.png" alt="Image 3" />
+        <img src="image3.png" alt="Image 1" />
+        <img src="image2.png" alt="Image 2" />
+
+        <!-- Duplicated images for seamless loop -->
+        <img src="image5.png" alt="Image 1" />
+        <img src="image6.png" alt="Image 2" />
+        <img src="image4.png" alt="Image 3" />
+        <img src="image3.png" alt="Image 1" />
+        <img src="image2.png" alt="Image 2" />
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <h1>Welcome to ShopEase</h1>
+      <p>Everyone Deserves the Latest Tech – Shop Today</p>
+      <a href="#shop" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="shop" class="products">
+    <h2>Our Products</h2>
+
+    <div class="carousel-container">
+      <button id="left-btn" class="carousel-btn">&lt;</button>
+
+      <div id="product-carousel" class="product-carousel">
+        <!-- Product cards -->
+        <div class="product-card">
+          <img src="gaming mouse.png" alt="Gaming Mouse" />
+          <h3>Gaming Mouse</h3>
+          <p class="price">₹999</p>
+          <p class="rating">⭐⭐⭐☆☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Precision control for gaming pros.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="gaming chair.jpg" alt="Gaming Chair" />
+          <h3>Gaming Chair</h3>
+          <p class="price">₹9,999</p>
+          <p class="rating">⭐⭐⭐⭐☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Comfortable seating for long sessions.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="smart watch.jpg" alt="Smart Watch" />
+          <h3>Smart Watch</h3>
+          <p class="price">₹3,999</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Stay connected on the go.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="headphones.webp" alt="Wireless Headphones" />
+          <h3>Wireless Headphones</h3>
+          <p class="price">₹2,499</p>
+          <p class="rating">⭐⭐⭐⭐☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Immersive sound without wires.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="cancel noise.png" alt="Noise Cancelling Headphones" />
+          <h3>Noise Cancelling Headphones</h3>
+          <p class="price">₹4,299</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Block out distractions, enjoy music.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="MK.png" alt="Mechanical Keyboard" />
+          <h3>Mechanical Keyboard</h3>
+          <p class="price">₹3,599</p>
+          <p class="rating">⭐⭐⭐⭐☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Tactile feedback for gamers & coders.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="USB.png" alt="USB-C Hub" />
+          <h3>USB-C Hub</h3>
+          <p class="price">₹1,299</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Expand your laptop ports easily.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="applewatch ultra.png" alt="Apple Watch Ultra" />
+          <h3>Apple Watch Ultra</h3>
+          <p class="price">₹79,900</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Premium build with advanced GPS and health features.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="macbook air.png" alt="MacBook Air" />
+          <h3>MacBook Air M2</h3>
+          <p class="price">₹1,19,900</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Lightweight with powerful M2 chip and Retina display.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="Refrigerator.png" alt="Refrigerator" />
+          <h3>Refrigerator</h3>
+          <p class="price">₹24,999</p>
+          <p class="rating">⭐⭐⭐⭐☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Energy-efficient cooling with spacious storage.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="wifi.png" alt="WiFi Router" />
+          <h3>WiFi Router</h3>
+          <p class="price">₹3,299</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">High-speed internet for your home.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="SHC.png" alt="Smart Home Camera" />
+          <h3>Smart Home Camera</h3>
+          <p class="price">₹5,499</p>
+          <p class="rating">⭐⭐⭐⭐☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Keep your home secure anytime.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="4k moniters.png" alt="4K Monitor" />
+          <h3>4K Monitor</h3>
+          <p class="price">₹29,999</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Ultra HD display for professionals.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="bluetooth speaker.webp" alt="Bluetooth Speaker" />
+          <h3>Bluetooth Speaker</h3>
+          <p class="price">₹1,899</p>
+          <p class="rating">⭐⭐⭐⭐☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Portable music for every occasion.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="portable image.png" alt="Portable Projector" />
+          <h3>Portable Projector</h3>
+          <p class="price">₹14,499</p>
+          <p class="rating">⭐⭐⭐⭐☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Big screen anywhere, anytime.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="robert vaccum.png" alt="Robot Vacuum" />
+          <h3>Robot Vacuum</h3>
+          <p class="price">₹19,999</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Automatic cleaning made easy.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="smart light.png" alt="Smart Light" />
+          <h3>Smart Light</h3>
+          <p class="price">₹799</p>
+          <p class="rating">⭐⭐⭐☆☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Control lighting with your phone.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="dslr camera.png" alt="DSLR Camera" />
+          <h3>DSLR Camera</h3>
+          <p class="price">₹25,999</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Capture life’s best moments.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="wireless charger.png" alt="Wireless Charger" />
+          <h3>Wireless Charger</h3>
+          <p class="price">₹1,299</p>
+          <p class="rating">⭐⭐⭐⭐☆</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Quick charge without the cords.</p>
+        </div>
+
+        <div class="product-card">
+          <img src="image stand.png" alt="Mobile Stand" />
+          <h3>Mobile Stand</h3>
+          <p class="price">₹450</p>
+          <p class="rating">⭐⭐⭐⭐⭐</p>
+          <div class="product-buttons">
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+          </div>
+          <p class="desc">Keep your device at perfect angle.</p>
+        </div>
+      </div>
+
+      <button id="right-btn" class="carousel-btn">&gt;</button>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <form id="contact-form">
+    <input type="text" name="Name" placeholder="Name" required />
+    <input type="email" name="Email" placeholder="Email" required />
+    <textarea name="Message" placeholder="Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="form-status"></p>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const contactForm = document.getElementById("contact-form");
+  const statusMsg = document.getElementById("form-status");
+
+  contactForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    
+    const formData = new FormData(contactForm);
+
+    fetch("", { // Replace with your Google Apps Script URL
+      method: "POST",
+      body: formData
+    })
+    .then(res => res.text())
+    .then(data => {
+      statusMsg.textContent = "Message sent successfully!";
+      statusMsg.style.color = "green";
+      contactForm.reset();
+    })
+    .catch(err => {
+      statusMsg.textContent = "Error sending message!";
+      statusMsg.style.color = "red";
+      console.error(err);
+    });
+  });
+});
+</script>
+
+
+  
+
+  <!-- Cart Section -->
+  <section id="cart" class="cart-section">
+    <h2>Your Cart</h2>
+    <p>Cart is empty. Add products to see them here.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ShopEase | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
